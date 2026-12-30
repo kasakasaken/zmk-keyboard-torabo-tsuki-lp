@@ -8,43 +8,42 @@
 
         layer_0 {
             bindings = <
-                &none &none &none &none &none &none                         &none &none &none &none &none &none
-                &none &kp Q &kp W &kp E &kp R &kp T                         &kp Y &kp U &kp I &kp O &kp P &none
-                &none &kp A &kp S &mt LEFT_SHIFT D &mt LEFT_CONTROL F &kp G &none &none &kp H &mt LEFT_CONTROL J &mt LEFT_SHIFT K &kp L &kp SEMI &kp MINUS
-                &none &kp Z &kp X &kp C &kp V &kp B                         &none &none &kp N &kp M &kp COMMA &kp DOT &kp FSLH &none
-                &kp LCTRL &none &kp LGUI &kp LALT &none &lt 1 SPACE &mt LEFT_SHIFT LANGUAGE_1 &mt RIGHT_SHIFT LANGUAGE_2 &lt 2 ENTER &kp BSPC &none &none &none &kp TAB
+&none  &none           &none           &none             &none               &none                              &none        &none               &none             &none           &none               &none
+&none  &kp Q           &kp W           &kp E             &kp R               &kp T                              &kp Y        &kp U               &kp I             &kp O           &kp P               &none
+&none  &mt LEFT_WIN A  &mt LEFT_ALT S  &mt LEFT_SHIFT D  &mt LEFT_CONTROL F  &kp G      &none         &none     &kp H        &mt LEFT_CONTROL J  &mt LEFT_SHIFT K  &mt LEFT_ALT L  &mt LEFT_WIN MINUS  &none
+&none  &kp Z           &kp X           &kp C             &kp V               &kp B      &none         &none     &kp N        &kp M               &kp COMMA         &kp DOT         &kp FSLH            &none
+&none  &none           &none           &none             &lt 1 SPACE         &lt 2 TAB  &lt 3 ESCAPE  &kp BSPC  &lt 2 ENTER  &none               &none             &none           &none               &none
             >;
         };
 
         layer_1 {
             bindings = <
-                &none &none &none &none &none &none                         &none &none &none &none &none &none
-                &none &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4) &kp LS(N5) &kp LS(N6) &kp LS(N7) &kp LS(N8) &kp LS(N9) &kp LS(N0) &none
-                &none &kp ESC &trans &kp PG_UP &kp INT1 &kp LS(LEFT_BRACKET) &none &none &kp LS(SEMI) &kp LS(EQUAL) &kp LS(RIGHT_BRACKET) &kp LS(BACKSLASH) &kp INT3 &trans
-                &none &trans &trans &kp PG_DN &kp LS(INT1) &kp LS(LEFT_BRACKET) &none &none &kp SEMI &kp LS(EQUAL) &kp LS(RIGHT_BRACKET) &kp LS(BACKSLASH) &kp LS(N2) &none
-                &trans &trans &trans &trans &trans &trans                   &none &none &trans &kp DEL &none &none &none &trans
+&none   &none       &none       &none       &none         &none                               &none         &none          &none                  &none              &none       &none
+&none   &kp LS(N7)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)    &kp LS(N5)                          &kp LS(N6)    &kp LS(N7)     &kp LS(N8)             &kp LS(N9)         &kp LS(N0)  &none
+&none   &kp ESC     &trans      &kp PG_UP   &kp INT1      &kp LS(LEFT_BRACKET)  &none  &none  &kp LS(SEMI)  &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp INT3    &trans
+&none   &trans      &trans      &kp PG_DN   &kp LS(INT1)  &kp LS(LEFT_BRACKET)  &none  &none  &kp SEMI      &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp LS(N2)  &none
+&trans  &trans      &trans      &trans      &trans        &trans                &none  &none  &trans        &kp DEL        &none                  &none              &none       &trans
             >;
         };
 
         layer_2 {
             bindings = <
-                &none &none &none &none &none &none                         &none &kp PSCRN &none &none &none &none
-                &none &kp BSPC &kp KP_N7 &kp KP_N8 &kp KP_N9 &kp KP_PLUS    &none &trans &trans &trans &trans &none
-                &none &kp ESC &kp KP_N4 &kp KP_N5 &kp KP_N6 &kp KP_MINUS    &none &none &trans &mkp LCLK &kp UP &mkp RCLK &trans &trans
-                &none &kp KP_N0 &kp KP_N1 &kp KP_N2 &kp KP_N3 &kp KP_DOT    &none &none &trans &kp LEFT &kp DOWN &kp RIGHT &trans &none
-                &trans &trans &trans &trans &trans &trans                   &none &none &trans &kp DEL &none &none &none &trans
+&none   &none            &none            &none      &none      &none                   &none   &kp PSCRN  &none     &none      &none   &none
+&none   &none            &kp KP_N7        &kp KP_N8  &kp KP_N9  &none                   &none   &trans     &trans    &trans     &trans  &none
+&none   &kp KP_NUMBER_0  &kp KP_N4        &kp KP_N5  &kp KP_N6  &none   &none   &none   &trans  &mkp LCLK  &kp UP    &mkp RCLK  &trans  &trans
+&none   &none            &kp KP_NUMBER_1  &kp KP_N2  &kp KP_N3  &none   &none   &none   &trans  &kp LEFT   &kp DOWN  &kp RIGHT  &trans  &none
+&trans  &trans           &trans           &trans     &trans     &trans  &trans  &trans  &trans  &trans     &none     &none      &none   &trans
             >;
         };
 
         layer_3 {
             bindings = <
-                &none &none &none &none &none &none                         &none &none &none &none &none &none
-                &none &kp DEL &kp F7 &kp F8 &kp F9 &kp F10                 &kp C_VOL_UP &kp C_BRI_UP &kp PG_UP &none &none &none
-                &none &kp ESC &kp F4 &kp F5 &kp F6 &kp F11                 &none &none &kp C_VOL_DN &kp C_BRI_DN &kp PG_DN &none &none &none
-                &none &trans &kp F1 &kp F2 &kp F3 &kp F12                  &none &none &none &none &none &none &none &none
-                &trans &trans &trans &trans &trans &trans                   &none &none &trans &trans &none &none &none &trans
+&none   &none    &none   &none   &none   &none                  &none         &none         &none      &none  &none  &none
+&none   &kp DEL  &kp F7  &kp F8  &kp F9  &kp F10                &kp C_VOL_UP  &kp C_BRI_UP  &kp PG_UP  &none  &none  &none
+&none   &kp ESC  &kp F4  &kp F5  &kp F6  &kp F11  &none  &none  &kp C_VOL_DN  &kp C_BRI_DN  &kp PG_DN  &none  &none  &none
+&none   &trans   &kp F1  &kp F2  &kp F3  &kp F12  &none  &none  &none         &none         &none      &none  &none  &none
+&trans  &trans   &trans  &trans  &trans  &trans   &none  &none  &trans        &trans        &none      &none  &none  &trans
             >;
         };
     };
 };
-

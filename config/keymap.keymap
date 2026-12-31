@@ -55,13 +55,9 @@
     };
 };
 
-#if CONFIG_ZMK_SPLIT_ROLE_CENTRAL
-
-&trackball_listener {
+&pointing_listener {
     scroll_layer {
         layers = <3>;
         input-processors = <&zip_xy_to_scroll_mapper>;
     };
 };
-
-#endif

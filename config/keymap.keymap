@@ -25,31 +25,31 @@
 
         layer_1 {
             bindings = <
-&none   &none             &none          &none             &none               &none                           &none         &none          &none                  &none              &none       &none
-&none   &kp LS(N7)        &kp LS(N2)     &kp LS(N1)        &kp LS(LEFT_BRACE)  &kp RS(EQUAL)                   &kp LS(N6)    &kp LS(N7)     &kp LS(N8)             &kp LS(N9)         &kp LS(N0)  &none
-&none   &kp LEFT_BRACKET  &kp SEMICOLON  &kp LS(NUMBER_4)  &none               &none          &none   &none    &kp LS(SEMI)  &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp INT3    &trans
-&none   &none             &kp CARET      &none             &kp LS(BACKSLASH)   &kp BACKSLASH  &none   &none    &kp SEMI      &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp LS(N2)  &none
-&trans  &trans            &trans         &trans            &trans              &trans         &trans  &kp DEL  &trans        &none          &none                  &none              &none       &trans
+&none   &none             &none          &none             &none               &none                           &none                 &none           &none                  &none              &none        &none
+&none   &kp LS(N7)        &kp LS(N2)     &kp LS(N1)        &kp LS(LEFT_BRACE)  &kp RS(EQUAL)                   &kp NON_US_BACKSLASH  &kp LS(INT_RO)  &kp RIGHT_BRACKET      &kp PIPE           &kp PERCENT  &none
+&none   &kp LEFT_BRACKET  &kp SEMICOLON  &kp LS(NUMBER_4)  &trans              &trans         &none   &none    &kp LS(NUMBER_3)      &trans          &kp LS(ASTERISK)       &kp LS(N9)         &trans       &trans
+&none   &trans            &kp LS(EQUAL)  &trans            &kp LS(BACKSLASH)   &kp INT_RO     &none   &none    &kp LS(NUMBER_6)      &trans          &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &trans       &none
+&trans  &trans            &trans         &trans            &trans              &trans         &trans  &kp DEL  &trans                &none           &none                  &none              &none        &trans
             >;
         };
 
         layer_2 {
             bindings = <
-&none   &none            &none            &none      &none      &none                                   &none           &kp PSCRN  &none     &none      &none   &none
-&none   &none            &kp KP_N7        &kp KP_N8  &kp KP_N9  &none                                   &none           &trans     &trans    &trans     &trans  &none
-&none   &kp KP_NUMBER_0  &kp KP_N4        &kp KP_N5  &kp KP_N6  &none           &none       &none       &trans          &mkp LCLK  &kp UP    &mkp RCLK  &trans  &trans
-&none   &none            &kp KP_NUMBER_1  &kp KP_N2  &kp KP_N3  &none           &bt BT_CLR  &none       &trans          &kp LEFT   &kp DOWN  &kp RIGHT  &trans  &none
-&trans  &trans           &trans           &trans     &trans     &kp LANGUAGE_1  &trans      &kp DELETE  &kp LANGUAGE_2  &trans     &none     &none      &none   &trans
+&none   &none            &none            &none      &none      &none                                      &none            &kp PSCRN        &none     &none              &none       &none
+&none   &trans           &kp KP_N7        &kp KP_N8  &kp KP_N9  &kp SQT                                    &kp PRINTSCREEN  &kp LC(PAGE_UP)  &trans    &kp LC(PAGE_DOWN)  &kp LA(F4)  &none
+&none   &kp KP_NUMBER_0  &kp KP_N4        &kp KP_N5  &kp KP_N6  &kp PERIOD         &none       &none       &kp PAGE_UP      &mkp LCLK        &kp UP    &mkp RCLK          &trans      &trans
+&none   &trans           &kp KP_NUMBER_1  &kp KP_N2  &kp KP_N3  &kp LS(SEMICOLON)  &bt BT_CLR  &none       &kp PAGE_DOWN    &kp LEFT         &kp DOWN  &kp RIGHT          &trans      &none
+&trans  &trans           &trans           &trans     &trans     &kp LANGUAGE_2     &trans      &kp DELETE  &kp LANG1        &trans           &none     &none              &none       &trans
             >;
         };
 
         layer_3 {
             bindings = <
-&none   &none    &none   &none   &none   &none                    &none         &none         &none      &none  &none  &none
-&none   &kp DEL  &kp F7  &kp F8  &kp F9  &kp F10                  &kp C_VOL_UP  &kp C_BRI_UP  &kp PG_UP  &none  &none  &none
-&none   &kp ESC  &kp F4  &kp F5  &kp F6  &kp F11  &none   &none   &kp C_VOL_DN  &kp C_BRI_DN  &kp PG_DN  &none  &none  &none
-&none   &trans   &kp F1  &kp F2  &kp F3  &kp F12  &none   &none   &none         &none         &none      &none  &none  &none
-&trans  &trans   &trans  &trans  &trans  &trans   &trans  &trans  &trans        &trans        &none      &none  &none  &trans
+&none   &none   &none   &none   &none   &none                               &none    &none    &none    &none   &none       &none
+&none   &trans  &kp F7  &kp F8  &kp F9  &trans                              &kp F10  &kp F11  &kp F12  &trans  &trans      &none
+&none   &trans  &kp F4  &kp F5  &kp F6  &trans  &none         &none         &trans   &trans   &trans   &trans  &trans      &none
+&none   &trans  &kp F1  &kp F2  &kp F3  &trans  &bt BT_SEL 0  &bt BT_SEL 1  &trans   &trans   &trans   &trans  &bt BT_CLR  &none
+&trans  &trans  &trans  &trans  &trans  &trans  &trans        &trans        &trans   &trans   &none    &none   &none       &trans
             >;
         };
     };

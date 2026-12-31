@@ -1,8 +1,8 @@
+#include <input/processors.dtsi>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
-#include <input/processors.dtsi>
 
 &mt {
     flavor = "tap-preferred";
@@ -25,11 +25,11 @@
 
         layer_1 {
             bindings = <
-&none   &none        &none          &none             &none              &none                        &none         &none          &none                  &none              &none       &none
-&none   &kp LS(N7)   &kp LS(N2)     &kp LS(N1)        &kp LS(AT_SIGN)    &kp RS(CARET)                &kp LS(N6)    &kp LS(N7)     &kp LS(N8)             &kp LS(N9)         &kp LS(N0)  &none
-&none   &kp AT_SIGN  &kp SEMICOLON  &kp LS(NUMBER_4)  &none              &none          &none  &none  &kp LS(SEMI)  &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp INT3    &trans
-&none   &none        &kp CARET      &none             &kp LS(BACKSLASH)  &kp BACKSLASH  &none  &none  &kp SEMI      &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp LS(N2)  &none
-&trans  &trans       &trans         &trans            &trans             &trans         &none  &none  &trans        &kp DEL        &none                  &none              &none       &trans
+&none   &none             &none          &none             &none               &none                        &none         &none          &none                  &none              &none       &none
+&none   &kp LS(N7)        &kp LS(N2)     &kp LS(N1)        &kp LS(LEFT_BRACE)  &kp RS(EQUAL)                &kp LS(N6)    &kp LS(N7)     &kp LS(N8)             &kp LS(N9)         &kp LS(N0)  &none
+&none   &kp LEFT_BRACKET  &kp SEMICOLON  &kp LS(NUMBER_4)  &none               &none          &none  &none  &kp LS(SEMI)  &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp INT3    &trans
+&none   &none             &kp CARET      &none             &kp LS(BACKSLASH)   &kp BACKSLASH  &none  &none  &kp SEMI      &kp LS(EQUAL)  &kp LS(RIGHT_BRACKET)  &kp LS(BACKSLASH)  &kp LS(N2)  &none
+&trans  &trans            &trans         &trans            &trans              &trans         &none  &none  &trans        &kp DEL        &none                  &none              &none       &trans
             >;
         };
 
